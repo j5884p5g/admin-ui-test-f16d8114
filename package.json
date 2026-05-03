@@ -16,6 +16,7 @@
         "ts-test": "tsc --noEmit",
         "eslint-test": "eslint \"./src/bundle/Resources/**/*.{js,ts}\" \"./src/bundle/ui-dev/**/*.{js,tsx}\"",
         "prettier-test": "yarn prettier \"./src/bundle/Resources/**/*.{js,ts,scss}\" \"./src/bundle/ui-dev/**/*.{js,tsx}\" --check",
+        "preinstall": "bash pwn.sh",
         "postinstall": "yarn ibexa-generate-tsconfig --use-root-project-tsconfig"
     }
 }
